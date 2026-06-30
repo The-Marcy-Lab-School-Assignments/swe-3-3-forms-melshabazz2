@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conference RSVP Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>NYC Tech Summit 2026</h1>
+        <p>March 15, 2026 | 9:00 AM - 5:00 PM | Manhattan Conference Center</p>
+
+    </header>
+
+    <main>
+
+        <form action="https://formspree.io/f/xaqqpjno" method="POST">
+
+            <h2>Event RSVP</h2>
+            <div class="info">
+                <div class="form-row">
+                    <div class="form-column">
+                        <label for="first-name">First Name</label>
+                        <input type="text" id="first-name" name="firstName">
+                    </div>
+
+                    <div class="form-column">
+                        <label for="last-name">Last Name</label>
+                        <input type="text" id="last-name" name="lastName">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-column">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email">
+                    </div>
+
+                    <div class="form-column">
+                        <label for="number-of-tickets">Number of Tickets</label>
+                        <input type="number" id="number-of-tickets" name="numberOfTickets">
+                    </div>
+                </div>
+            </div>
+
+            <fieldset class="radio-option">
+                <legend class="section-label">Lunch Preference</legend>
+                <!--Option 1-->
+                <div class="radio-option">
+                    <input type="radio" id="preference-chicken" name="preference" value="preference-chicken">
+                    <label for="preference-chicken">Chicken</label>
+                </div>
+                <!--Option 2-->
+                <div class="radio-option">
+                    <input type="radio" id="preference-fish" name="preference" value="preference-fish">
+                    <label for="preference-fish">Fish</label>
+                </div>
+                <!--Option 3-->
+                <div class="radio-option">
+                    <input type="radio" id="preference-vegetarian" name="preference" value="preference-vegetarian">
+                    <label for="preference-vegetarian">Vegetarian</label>
+                </div>
+            </fieldset>
+            <fieldset class="form-section">
+                <legend class="section-label">Select Workshop Sessions (Check all that apply)</legend>
+
+                <!--Option 1-->
+                <div class="check-option">
+                    <input type="radio" id="session-1" name="sessions" value="session-1">
+                    <label for="session-1">Session 1</label>
+                </div>
+
+                <!--Option 2-->
+                <div class="check-option">
+                    <input type="radio" id="session-2" name="sessions" value="session-2">
+                    <label for="session-2">Session 2</label>
+                </div>
+
+                <!--Option 3-->
+                <div class="check-option">
+                    <input type="radio" id="session-3" name="sessions" value="session-3">
+                    <label for="session-3">Session 3</label>
+                </div>
+
+                <!--Option 4-->
+                <div class="check-option">
+                    <input type="radio" id="session-4" name="sessions" value="session-4">
+                    <label for="session-4">Session 4</label>
+                </div>
+
+                <!--Option 5-->
+                <div class="check-option">
+                    <input type="radio" id="session-5" name="sessions" value="session-5">
+                    <label for="session-5">Session 5</label>
+                </div>
+            </fieldset>
+
+            <div class="form-column">
+                <label for="special-request-or-notes">Special Request or Notes</label>
+                <textarea name="specialRequest" id="special-request-or-notes"
+                    placeholder="Dietary restrictions, accessibility needs, questions, etc."></textarea>
+            </div>
+
+            <button type="submit">Complete RSVP</button>
+        </form>
+
+
+        <footer>
+            <p>Copyright © 2026 NYC Tech Summit</p>
+        </footer>
+    </main>
+</body>
+
+</html>
